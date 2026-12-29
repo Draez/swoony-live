@@ -18,12 +18,12 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 export const metadata: Metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
-  title: "Tuolla: kuka täällä sopii sinulle?",
+  title: "Viba: kuka täällä sopii sinulle?",
   description:
-    "Skannaa koodi baarin ovella. Näet paikalla olevat sinkut, miksi sopisitte yhteen ja mistä aloittaa juttelu.",
+    "Skannaa koodi baarin ovella. Näet, ketkä paikalla ovat sinkkuja, miksi sopisitte yhteen ja miten jutun saa alkuun.",
   openGraph: {
     title: "Kuka täällä sopii sinulle?",
-    description: "Skannaa koodi baarin ovella ja näe, ketkä paikalla ovat sinkkuja.",
+    description: "Skannaa koodi baarin ovella, niin näet, ketkä paikalla ovat sinkkuja.",
     type: "website",
     locale: "fi_FI",
     ...(siteUrl ? { url: siteUrl } : {}),

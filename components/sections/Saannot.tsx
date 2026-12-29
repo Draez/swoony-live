@@ -1,8 +1,8 @@
 const saannot = [
-  ["Vain paikalla olevat näkevät sinut", "Kukaan ei voi selata sinua kotisohvalta."],
-  ["Vuorokauden päästä katoat listalta", "Mätsit ja viestit jäävät teille."],
-  ["Tykkäyksesi pysyy salassa", "Hän saa tietää siitä vain, jos tykkää takaisin."],
-  ["Piiloudut yhdellä napautuksella", "Voit myös estää ja ilmoittaa kenet tahansa."],
+  ["Vain paikalla olevat näkevät sinut", "Kukaan ei voi selata profiiliasi kotisohvalta."],
+  ["Vuorokauden päästä katoat listalta", "Mätsit ja viestit säilyvät."],
+  ["Tykkäyksesi pysyy salassa", "Toinen saa tietää siitä vain, jos tykkää takaisin."],
+  ["Pääset piiloon yhdellä napautuksella", "Voit myös estää kenet tahansa tai tehdä ilmoituksen."],
   ["Vain baareissa, joissa on ikäraja", "Ovella tarkistetaan ikä, ja jokainen vahvistaa puhelinnumeronsa."],
 ];
 

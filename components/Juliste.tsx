@@ -47,7 +47,7 @@ export function Juliste() {
             className="b"
             style={{ display: "inline-flex", alignItems: "center", gap: "1.4cqw", fontSize: "9cqw", lineHeight: 1 }}
           >
-            Tuolla
+            Viba
             <span style={{ width: "13.5cqw" }}>
               <Kasi width="100%" />
             </span>

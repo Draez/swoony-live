@@ -30,7 +30,7 @@ export function Liike() {
     document.querySelectorAll(".go, #mukaan, #baarit, footer").forEach((el) => painikkeet.observe(el));
 
     const klikkaus = (e: MouseEvent) => {
-      if (e.target instanceof Element && e.target.closest("[data-cta]")) seuraa("tuolla_cta");
+      if (e.target instanceof Element && e.target.closest("[data-cta]")) seuraa("viba_cta");
     };
     document.addEventListener("click", klikkaus);
 
@@ -44,7 +44,7 @@ export function Liike() {
   return (
     <div className="pohja" ref={pohja}>
       <a href="#mukaan" data-cta>
-        Haluan kuulla, missä
+        Haluan tietää, missä
       </a>
     </div>
   );

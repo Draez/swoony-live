@@ -22,7 +22,7 @@ export function Mukaan() {
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <h2 className="b h2">Missä koodi on ovella?</h2>
             <p className="ld">
-              Pilotti alkaa alkuvuonna 2027 yhdessä baarissa, todennäköisesti pääkaupunkiseudulla. Jätä
+              Pilotti käynnistyy alkuvuodesta 2027 yhdessä baarissa, todennäköisesti pääkaupunkiseudulla. Jätä
               sähköpostisi, niin kerromme, missä.
             </p>
             <p className="sm" style={{ fontWeight: 600 }}>
@@ -32,7 +32,7 @@ export function Mukaan() {
           <div>
             <Lomake
               tyyppi="sinkku"
-              nappi="Haluan kuulla, missä"
+              nappi="Haluan tietää, missä"
               nappiTyyli={{ width: "100%" }}
               alaviite={<p className="sm">Käytämme tietojasi vain pilotin järjestämiseen.</p>}
               kiitos={

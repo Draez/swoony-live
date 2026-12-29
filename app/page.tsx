@@ -6,7 +6,6 @@ import { Ilta } from "@/components/sections/Ilta";
 import { Kysyttya } from "@/components/sections/Kysyttya";
 import { Mukaan } from "@/components/sections/Mukaan";
 import { Saannot } from "@/components/sections/Saannot";
-import { Vastaukset } from "@/components/sections/Vastaukset";
 
 const tietosuojaUrl = process.env.NEXT_PUBLIC_TIETOSUOJA_URL;
 
@@ -29,7 +28,6 @@ export default function Page() {
           </header>
           <main id="alku">
             <Hero />
-            <Vastaukset />
             <Saannot />
             <Ilta />
             <Mukaan />
@@ -42,7 +40,7 @@ export default function Page() {
                 <Logo fontSize={26} gap={4} kasi={39} />
               </span>
               <p className="sm">
-                Swoony Oy, 3358461-2. Vain täysi-ikäisille. Kuvan ihmiset eivät ole käyttäjiä.
+                Swoony Oy, 3358461-2. Vain täysi-ikäisille. Kuvien ihmiset eivät ole käyttäjiä.
                 {tietosuojaUrl && (
                   <span>
                     {" "}

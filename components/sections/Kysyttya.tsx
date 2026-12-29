@@ -1,7 +1,7 @@
 const kysymykset = [
   [
     "Onko tämä sinkkuilta?",
-    "Ei. Baari on auki niin kuin aina, esimerkiksi tavallisena lauantaina. Mukana ovat vain ne, jotka skannaavat koodin.",
+    "Ei. Baarissa on ihan tavallinen ilta, vaikkapa lauantai. Mukana ovat vain ne, jotka skannaavat koodin.",
   ],
   [
     "Entä jos paikalla on vain muutama sinkku?",
@@ -10,9 +10,9 @@ const kysymykset = [
   ["Pitääkö ladata sovellus?", "Ei. Koodi avaa sivun puhelimesi selaimeen."],
   [
     "Voiko mukaan tulla kaverin kanssa?",
-    "Voi, ja kannattaa. Varattu kaveri voi olla mukana illassa ilman profiilia.",
+    "Voi, ja kannattaakin. Varattu kaveri ei tarvitse profiilia.",
   ],
-  ["Kuka tämän tekee?", "Swoony Oy, suomalainen yritys, joka tekee myös deittipalvelu Swoonya."],
+  ["Kuka tämän takana on?", "Swoony Oy, suomalainen yritys, joka tekee myös deittipalvelu Swoonya."],
 ];
 
 export function Kysyttya() {

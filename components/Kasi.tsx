@@ -38,7 +38,7 @@ export function Logo({ fontSize, gap, kasi }: { fontSize: number; gap: number; k
         color: "#1E17B8",
       }}
     >
-      Tuolla
+      Viba
       <Kasi width={kasi} />
     </span>
   );

@@ -54,7 +54,7 @@ export function Lomake({ tyyppi, nappi, nappiTyyli, alaviite, kiitos, children }
       setTila("auki");
       return;
     }
-    seuraa("tuolla_ilmoittautui", { tyyppi, ika: tiedot.ika, sukupuoli: tiedot.sukupuoli });
+    seuraa("viba_ilmoittautui", { tyyppi, ika: tiedot.ika, sukupuoli: tiedot.sukupuoli });
     setTila("valmis");
   }
 

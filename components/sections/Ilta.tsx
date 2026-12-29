@@ -14,14 +14,14 @@ const vaiheet = [
   {
     klo: "21.40",
     vari: "#BDEBD0",
-    otsikko: "Tykkäys on molemminpuolinen",
-    teksti: "Vasta nyt voitte viestitellä. Kumpikaan ei jää arvailemaan.",
+    otsikko: "Tykkäätte toisistanne",
+    teksti: "Vasta nyt voitte viestitellä. Kummankaan ei tarvitse arvailla.",
   },
   {
     klo: "21.41",
     vari: "#FFE27A",
-    otsikko: "Kävelet luo",
-    teksti: "Hän on samassa huoneessa ja tietää, että tulet.",
+    otsikko: "Menet juttelemaan",
+    teksti: "Hän on samassa baarissa ja tietää, että olet tulossa.",
   },
 ];
 

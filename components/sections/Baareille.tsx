@@ -12,7 +12,7 @@ export function Baareille() {
           <ul className="bu">
             <li>
               <b>Te</b>
-              <span>Juliste oveen ja koodi pöytiin.</span>
+              <span>Juliste oveen ja koodit pöytiin.</span>
             </li>
             <li>
               <b>Me</b>
@@ -29,7 +29,7 @@ export function Baareille() {
             nappiTyyli={{ background: "#FFB9D2", color: "#1E17B8" }}
             kiitos={
               <p className="b" style={{ fontSize: 32 }}>
-                Kiitos. Palaamme sähköpostilla.
+                Kiitos! Palaamme asiaan sähköpostitse.
               </p>
             }
           >

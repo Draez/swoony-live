@@ -10,12 +10,12 @@ export function JaaNappi() {
     const url = location.href.split("#")[0];
     try {
       if (typeof navigator.share === "function") {
-        await navigator.share({ title: "Tuolla", text: "Kuka täällä sopii sinulle?", url });
+        await navigator.share({ title: "Viba", text: "Kuka täällä sopii sinulle?", url });
       } else {
         await navigator.clipboard.writeText(url);
         setTeksti("Linkki kopioitu");
       }
-      seuraa("tuolla_jako");
+      seuraa("viba_jako");
     } catch (err) {
       // AbortError: käyttäjä sulki jakovalikon itse
       if (!(err instanceof Error && err.name === "AbortError")) setTeksti("Kopioi osoite selaimesta");
